@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found — Emerald Holmes</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .not-found {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 24px;
+      gap: 20px;
+    }
+    .not-found .eyebrow { margin-bottom: 4px; }
+    .not-found h1 { font-size: clamp(36px, 6vw, 64px); margin-bottom: 12px; }
+    .not-found p { font-size: 17px; color: var(--muted); max-width: 380px; margin-bottom: 32px; }
+  </style>
+</head>
+<body>
+  <div class="announce">
+    <div class="container announce-inner">
+      <span>Free next-day delivery on orders of 2+ packs · Subscribe & save up to 20%</span>
+    </div>
+  </div>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Emerald Holmes</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Shop</a>
+        <a href="product.html?id=pack-60">Product</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#products" class="btn btn-primary btn-sm">Shop now</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="not-found">
+    <span class="eyebrow">404</span>
+    <h1><em>Nothing to see here.</em></h1>
+    <p>That page has gone AWOL. Let's get you back to the laundry.</p>
+    <a href="index.html" class="btn btn-primary">Back to home</a>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Emerald Holmes. All rights reserved.</span>
+        <span>Made in Ireland · Designed for the switched-on home</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

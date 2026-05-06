@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emerald Holmes — The switched-on home</title>
+  <meta name="description" content="Laundry sheets that actually work — no bottle, no mess, next day to your door. Once you switch, you won't go back." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Emerald Holmes — The switched-on home" />
+  <meta property="og:description" content="Laundry sheets that actually work — no bottle, no mess, next day to your door. Once you switch, you won't go back." />
+  <meta property="og:image" content="https://myemeraldhomes.com/cdn/shop/files/Welcome_Pacl_60_Eco_Laundry_Sheets_Non_Bio.png?v=1767183335&width=1200" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Emerald Holmes — The switched-on home" />
+  <meta name="twitter:description" content="Laundry sheets that actually work — no bottle, no mess, next day to your door." />
+  <meta name="twitter:image" content="https://myemeraldhomes.com/cdn/shop/files/Welcome_Pacl_60_Eco_Laundry_Sheets_Non_Bio.png?v=1767183335&width=1200" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announce">
+    <div class="container announce-inner">
+      <span>Free next-day delivery on orders of 2+ packs · Subscribe & save up to 20%</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Emerald Holmes</a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-active">Home</a>
+        <a href="#products">Shop</a>
+        <a href="product.html?id=pack-60">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#identity">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#products" class="btn btn-primary btn-sm">Shop now</a>
+        <button id="cartOpen" class="cart-trigger" aria-label="Open bag">
+          <span>Bag</span><span class="cart-pill" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">The switched-on home</span>
+        <h1>Your laundry sorted.<br/>Your plastic problem too.</h1>
+        <p class="lede">Laundry sheets that actually work — no bottle, no mess, next day to your door. Once you switch, you won't go back.</p>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">Shop sheets</a>
+          <a href="#how" class="btn btn-ghost">How it works →</a>
+        </div>
+        <div class="hero-trust">
+          <div><strong>4.77</strong><span>191 reviews</span></div>
+          <div><strong>60</strong><span>sheets per pack</span></div>
+          <div><strong>0</strong><span>plastic bottles</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://myemeraldhomes.com/cdn/shop/files/Welcome_Pacl_60_Eco_Laundry_Sheets_Non_Bio.png?v=1767183335&width=1400" alt="Emerald Holmes laundry sheets" />
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGO STRIP -->
+  <section class="logo-strip">
+    <div class="container">
+      <div class="logo-strip-inner">
+        <span>As seen in</span>
+        <span>SuperValu</span><span>·</span>
+        <span>RTÉ Today</span><span>·</span>
+        <span>Image Magazine</span><span>·</span>
+        <span>The Irish Times</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS GRID -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why switch</span>
+        <h2>Better in every measurable way.</h2>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit"><div class="b-icon">◐</div><h4>One sheet. One load.</h4><p>Pre-measured. No spills, no overdosing, no guessing.</p></div>
+        <div class="benefit"><div class="b-icon">◇</div><h4>Plant-based formula.</h4><p>OECD-301B biodegradable. Tough on stains, not on skin.</p></div>
+        <div class="benefit"><div class="b-icon">◯</div><h4>Zero plastic bottles.</h4><p>Recyclable cardboard sleeve. That's it.</p></div>
+        <div class="benefit"><div class="b-icon">◑</div><h4>Tiny carbon footprint.</h4><p>94% lighter to ship. Less fuel, less packaging, less waste.</p></div>
+        <div class="benefit"><div class="b-icon">▣</div><h4>Works in any machine.</h4><p>Hot, cold, front-loader, top-loader. Even hand-wash.</p></div>
+        <div class="benefit"><div class="b-icon">✦</div><h4>Made for sensitive skin.</h4><p>Hypoallergenic. Dermatologically tested. Baby-safe.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-cream" id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps. No mess.</h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step"><span class="step-num">01</span><h4>Drop a sheet in.</h4><p>Take a sheet and use the pre-perforated strip to place it under your laundry in the drum. One sheet for a normal load, two for heavy soil. No drawer, no mess.</p></div>
+        <div class="how-step"><span class="step-num">02</span><h4>Run as normal.</h4><p>Hot or cold, any cycle. The sheet dissolves completely on contact with water and gets to work — no residue left behind.</p></div>
+        <div class="how-step"><span class="step-num">03</span><h4>Hang. Done.</h4><p>Clothes come out clean and softly scented with a light rose hip fragrance. No bottle to recycle. That's it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Shop</span>
+        <h2>Pick your pack.</h2>
+        <p class="section-sub">Subscribe and save up to 20%. Skip, pause or cancel anytime.</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="section section-forest" id="compare">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-light">The switch</span>
+        <h2 class="h-light">Old detergent vs Emerald Holmes.</h2>
+      </div>
+      <div class="compare-table">
+        <div class="compare-row compare-head">
+          <div></div><div>Traditional detergent</div><div>Emerald Holmes</div>
+        </div>
+        <div class="compare-row"><div>Packaging</div><div>Plastic bottle</div><div>Cardboard sleeve</div></div>
+        <div class="compare-row"><div>Dosing</div><div>Cap, spillage, overdose</div><div>One pre-measured sheet</div></div>
+        <div class="compare-row"><div>Weight to ship</div><div>3kg+</div><div>180g</div></div>
+        <div class="compare-row"><div>Storage</div><div>Bulky shelf hog</div><div>Slips in a drawer</div></div>
+        <div class="compare-row"><div>Skin-friendly</div><div>Often harsh</div><div>Dermatologist tested</div></div>
+        <div class="compare-row"><div>Carbon footprint</div><div>High</div><div>~94% lower</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IDENTITY / ABOUT -->
+  <section class="section" id="identity">
+    <div class="container identity-grid">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>This is the home you run, not the one that runs you.</h2>
+      </div>
+      <div class="identity-copy">
+        <p>Emerald Holmes started with a simple thought: laundry shouldn't take up so much space, in your cupboard or in your head. So we made a sheet that does the job — properly, every time — and got rid of everything else.</p>
+        <p>No giant plastic bottles. No measuring caps. No sticky residue down the side of the shelf. Just one sheet, one load, and a quiet sense that you've made something work better.</p>
+        <p>This is the switched-on home. It's confident, considered, lightly opinionated. It cares about how things are made — and how they fit into a real, busy life. It doesn't lecture. It just chooses better.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section class="section section-cream">
+    <div class="container ingredients-grid">
+      <div class="ingredients-img">
+        <img src="https://myemeraldhomes.com/cdn/shop/files/Ingredients_2.jpg?v=1748552335&width=1200" alt="Ingredients"/>
+      </div>
+      <div>
+        <span class="eyebrow">What's inside</span>
+        <h2>Six plant-based ingredients. Nothing more.</h2>
+        <p class="lede">A formula short enough to read in full. Tough enough to handle a week of toddler laundry.</p>
+        <ul class="ingredients-list">
+          <li><strong>Sodium Dodecyl Sulfate</strong><span>Plant-derived surfactant — effectively removes dirt and stains</span></li>
+          <li><strong>Alcohol Polyglycol Ether</strong><span>Biodegradable — dissolves grease and oils</span></li>
+          <li><strong>Polyvinyl Alcohol</strong><span>Water-soluble, biodegradable polymer that forms the sheet — OECD 301B certified</span></li>
+          <li><strong>Tea Seed Oil</strong><span>Natural oil that nourishes fabrics while enhancing cleaning power</span></li>
+          <li><strong>Deionised Water</strong><span>Purified water base that prevents impurities in the formula</span></li>
+          <li><strong>Rose Hip Fragrance</strong><span>Light, natural scent derived from rose hip for a refreshing sea-breeze finish</span></li>
+        </ul>
+        <p style="font-size:12px;color:var(--muted);margin-top:20px;">OECD 301B certified biodegradable · Vegan & animal-free · Septic safe</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Real reviews</span>
+        <h2>4.77 / 5 from 191 verified customers.</h2>
+      </div>
+      <div class="reviews-grid" id="reviewGrid">
+        <article class="review"><div class="stars">★★★★★</div><p>"On my second order and totally happy. I have used a few different sheets and I honestly think these are the best all round."</p><div class="review-meta"><strong>Michelle</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"I'm extremely happy with my eco swap. I was so surprised how clean and fresh my clothes were — I was a heavy user of fragranced liquids. Amazing product. Now on monthly subscription."</p><div class="review-meta"><strong>Laura Nixon</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Best laundry sheets I ever used. I've been using Emerald laundry sheets for over a year now — much better than all others I've tried. Highly recommend."</p><div class="review-meta"><strong>Barbara</strong> · Verified buyer · 6-year supporter</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"A very effective, nice-smelling eco-friendly product that's easily storable. Does exactly what it promises."</p><div class="review-meta"><strong>Martina Nolan</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Sheets fully dissolve with no residue, and have a nice fresh scent. Clothes come out beautifully clean every time."</p><div class="review-meta"><strong>Mary Kehoe</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"This product doesn't affect my skin at all. I'm allergic to nickel and very sensitive to most detergents — these are the only ones that work for me."</p><div class="review-meta"><strong>Radiana Rabissoni</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Clothes are washed well, stains removed, lovely light scent. I won't go back to liquid detergent."</p><div class="review-meta"><strong>Elaine Baxter</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Bought after seeing it in SuperValu. Now I subscribe directly and save more. Easy decision."</p><div class="review-meta"><strong>Rónán T.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Three kids, one washing machine running constantly. These keep up. The pre-measured sheets make such a difference."</p><div class="review-meta"><strong>Fiona D.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Switched the whole house over. My partner was sceptical and is now a convert. The sheets dissolve completely — no residue."</p><div class="review-meta"><strong>James O'C.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★☆</div><p>"Very happy overall. Would prefer a slightly stronger scent but the cleaning performance is excellent and I love the eco packaging."</p><div class="review-meta"><strong>Una G.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Tried loads of eco detergents. This is the only one that genuinely cleans as well as the supermarket stuff."</p><div class="review-meta"><strong>Áine F.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"My eczema-prone skin has zero issues with these. Wish I'd switched years ago."</p><div class="review-meta"><strong>Niamh R.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"The packaging is gorgeous. Looks like something from a boutique, not a laundry product. And it actually works."</p><div class="review-meta"><strong>Cliodhna H.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Bought as a gift for my sister. She's now subscribed. That tells you everything."</p><div class="review-meta"><strong>Conor W.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Customer service was lovely when I needed to skip a delivery. Easy to manage, great product."</p><div class="review-meta"><strong>Sinead Q.</strong> · Verified buyer</div></article>
+        <article class="review"><div class="stars">★★★★★</div><p>"Excellent product, beautifully presented, and Irish-owned. Supporting local never felt this easy."</p><div class="review-meta"><strong>Brendan A.</strong> · Verified buyer</div></article>
+      </div>
+      <div class="reviews-actions">
+        <button class="btn btn-outline" id="reviewsToggle">Read all 191 reviews</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- UGC -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">@emeraldholmes</span>
+        <h2>Switched-on homes, doing the laundry better.</h2>
+      </div>
+      <div class="ugc-grid">
+        <div class="ugc-tile"><img src="https://myemeraldhomes.com/cdn/shop/files/IMG_2631_3.jpg?v=1767183335&width=600" alt=""/></div>
+        <div class="ugc-tile"><img src="https://myemeraldhomes.com/cdn/shop/files/Ingredients_2.jpg?v=1748552335&width=600" alt=""/></div>
+        <div class="ugc-tile"><img src="https://myemeraldhomes.com/cdn/shop/files/Ingredients_4.jpg?v=1748552334&width=600" alt=""/></div>
+        <div class="ugc-tile"><img src="https://myemeraldhomes.com/cdn/shop/files/Welcome_Pacl_60_Eco_Laundry_Sheets_Non_Bio.png?v=1767183335&width=600" alt=""/></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUSTAINABILITY STATS -->
+  <section class="section section-forest">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow eyebrow-light">By the numbers</span>
+        <h2 class="h-light">A small switch. A measurable shift.</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><strong>3</strong><span>plastic bottles saved per 60-pack</span></div>
+        <div class="stat"><strong>2kg</strong><span>CO₂ reduced per pack vs liquid detergent</span></div>
+        <div class="stat"><strong>4.5L</strong><span>water saved per pack in manufacturing</span></div>
+        <div class="stat"><strong>191</strong><span>verified 5-star reviews from real customers</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIPTION PITCH -->
+  <section class="section">
+    <div class="container sub-pitch">
+      <div>
+        <span class="eyebrow">Subscribe & save</span>
+        <h2>Set it. Forget it. Save up to 20%.</h2>
+        <p class="lede">Choose your cadence — every 4, 6 or 8 weeks. We'll send a fresh pack the day before you run out.</p>
+        <ul class="sub-list">
+          <li>Save 20% on a 4-week cadence</li>
+          <li>Save 15% on a 6-week cadence</li>
+          <li>Save 10% on an 8-week cadence</li>
+          <li>Skip, pause or cancel any time</li>
+          <li>Free shipping on every subscription order</li>
+        </ul>
+        <a href="#products" class="btn btn-primary">Start your subscription</a>
+      </div>
+      <div class="sub-visual">
+        <img src="https://myemeraldhomes.com/cdn/shop/files/Untitled_design_2-removebg-preview.png?v=1733340968&width=900" alt=""/>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">The journal</span>
+        <h2>Reading for the switched-on home.</h2>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card">
+          <div class="journal-img"><img src="https://myemeraldhomes.com/cdn/shop/files/Ingredients_2.jpg?v=1748552335&width=900" alt=""/></div>
+          <div class="journal-meta">Sustainability</div>
+          <h4>What's actually in your detergent (and why it matters)</h4>
+          <p>The ingredient list on the back of a typical bottle is longer than you'd expect. We unpack what each one does.</p>
+        </article>
+        <article class="journal-card">
+          <div class="journal-img"><img src="https://myemeraldhomes.com/cdn/shop/files/IMG_2631_3.jpg?v=1767183335&width=900" alt=""/></div>
+          <div class="journal-meta">How-to</div>
+          <h4>The cold-wash myth, and why it's the better choice</h4>
+          <p>Modern detergents work brilliantly at 30°C. Here's why running cooler is better for clothes, bills and the planet.</p>
+        </article>
+        <article class="journal-card">
+          <div class="journal-img"><img src="https://myemeraldhomes.com/cdn/shop/files/Ingredients_4.jpg?v=1748552334&width=900" alt=""/></div>
+          <div class="journal-meta">Brand · Jul 10, 2024</div>
+          <h4>Revolutionising Laundry: Discover the Benefits of Eco-Friendly Laundry Sheets</h4>
+          <p>How a small cardboard sleeve is replacing an entire category — and why the switch is easier than you think.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL CAPTURE -->
+  <section class="section section-cream-soft" id="emailCapture">
+    <div class="container email-capture">
+      <h2>Get 15% off your first pack.</h2>
+      <p>Plus the occasional note from us — never spam, never daily.</p>
+      <form id="emailForm" class="email-form">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn btn-primary">Get the code</button>
+      </form>
+      <div class="email-success">Check your inbox — your code's on the way.</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Everything you might want to know.</h2>
+      </div>
+      <div class="faq-tabs">
+        <button class="faq-tab active" data-filter="all">All</button>
+        <button class="faq-tab" data-filter="product">Product</button>
+        <button class="faq-tab" data-filter="shipping">Shipping</button>
+        <button class="faq-tab" data-filter="sub">Subscription</button>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" data-cat="product"><button class="faq-q"><span>How do the sheets work?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Drop one sheet directly into the drum (not the detergent drawer). It dissolves completely on contact with water — hot or cold — and works through the wash cycle. No residue, no scooping, no spillage.</p></div></div>
+        <div class="faq-item" data-cat="product"><button class="faq-q"><span>How many sheets per load?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>One sheet for a normal load, two for heavily soiled or oversized loads. Each pack of 60 is genuinely 60 washes — no fudged numbers.</p></div></div>
+        <div class="faq-item" data-cat="product"><button class="faq-q"><span>Are they safe for sensitive skin?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Yes. Hypoallergenic, dermatologically tested, and gentle enough for babies. The plant-based formula is free from optical brighteners, parabens and dyes.</p></div></div>
+        <div class="faq-item" data-cat="product"><button class="faq-q"><span>Do they work in cold water?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Yes — hot or cold, any cycle, any machine. They're particularly well-suited to a 30°C wash, which is better for clothes and your bill.</p></div></div>
+        <div class="faq-item" data-cat="shipping"><button class="faq-q"><span>How fast is delivery?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Ireland: next-day delivery on orders placed before 1pm. UK: 48-hour delivery on orders placed before 1pm. USA &amp; EU: 5–8 working days. Free shipping on orders of 2+ packs.</p></div></div>
+        <div class="faq-item" data-cat="shipping"><button class="faq-q"><span>Do you ship internationally?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Yes — we ship to Ireland, the UK, the USA, and across the EU. Tracked shipping on all international orders.</p></div></div>
+        <div class="faq-item" data-cat="sub"><button class="faq-q"><span>How does the subscription work?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Pick a cadence (every 4, 6 or 8 weeks), and we'll send a fresh pack the day before you run out. The shorter the cadence, the bigger the saving — up to 20%.</p></div></div>
+        <div class="faq-item" data-cat="sub"><button class="faq-q"><span>Can I skip or cancel?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Anytime. Skip a delivery or cancel your subscription by emailing us at <strong>info@myemeraldhomes.com</strong> — we'll sort it within 24 hours, no questions asked. No phone calls, no fine print.</p></div></div>
+        <div class="faq-item" data-cat="product"><button class="faq-q"><span>What's the packaging made of?</span><span class="faq-icon">+</span></button><div class="faq-a"><p>Recyclable cardboard sleeve. No plastic, no foil lining. Pop it in your paper recycling.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col footer-brand">
+        <div class="logo footer-logo">Emerald Holmes</div>
+        <p>The switched-on home.</p>
+        <p class="footer-contact">
+          <a href="mailto:info@myemeraldhomes.com">info@myemeraldhomes.com</a><br/>
+          <a href="tel:+353877817536">+353 87 781 7536</a><br/>
+          82 Fosters Avenue, Blackrock,<br/>Dublin, A94 YN22
+        </p>
+        <div class="footer-socials">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+          <a href="https://instagram.com/emerald.homes" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">YT</a>
+          <a href="https://tiktok.com/@emerald.homes" target="_blank" rel="noopener" aria-label="TikTok">TK</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <a href="product.html?id=pack-60">60 Sheets</a>
+        <a href="product.html?id=pack-120">2 Pack</a>
+        <a href="product.html?id=pack-180">3 Pack</a>
+        <a href="#products">Subscribe & Save</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#identity">About</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Journal</a>
+        <a href="#">Wholesale</a>
+      </div>
+      <div class="footer-col">
+        <h5>Help</h5>
+        <a href="#faq">FAQ</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Emerald Holmes. All rights reserved.</span>
+        <span>Made in Ireland · Designed for the switched-on home</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart" id="cart" aria-label="Shopping bag">
+    <header class="cart-head">
+      <h3>Your bag</h3>
+      <button id="cartClose" aria-label="Close">×</button>
+    </header>
+    <div class="cart-ship" id="shipProgress"></div>
+    <div class="cart-body" id="cartBody"></div>
+    <footer class="cart-foot" id="cartFoot">
+      <div class="cart-totals">
+        <span>Subtotal</span><span id="cartSubtotal">€0.00</span>
+      </div>
+      <p class="cart-note">Tax and shipping calculated at checkout.</p>
+      <button class="btn btn-primary btn-block">Checkout</button>
+    </footer>
+  </aside>
+
+  <!-- QUICK-ADD DRAWER -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Quick add">
+    <header class="drawer-head">
+      <h3 id="drTitle">Add to bag</h3>
+      <button id="drawerClose" aria-label="Close">×</button>
+    </header>
+    <div class="drawer-body">
+      <div class="dr-gallery">
+        <div class="dr-main"><img id="drMainImg" src="" alt=""/></div>
+        <div class="dr-thumbs" id="drThumbs"></div>
+      </div>
+      <h4 id="drName"></h4>
+      <div class="dr-sub" id="drSub"></div>
+
+      <div class="dr-block">
+        <div class="dr-label">Purchase</div>
+        <div class="dr-ptypes" id="purchaseType">
+          <button class="ptype active" data-ptype="sub">
+            <div class="ptype-title">Subscribe <span class="badge-save">Save up to 20%</span></div>
+            <div class="ptype-sub">Skip or cancel anytime</div>
+          </button>
+          <button class="ptype" data-ptype="one">
+            <div class="ptype-title">One-time</div>
+            <div class="ptype-sub">No commitment</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="dr-block dr-cadence active" id="cadence">
+        <div class="dr-label">Deliver every</div>
+        <div class="dr-cads">
+          <button class="cad-btn" data-cad="4"><div class="cad-weeks">4 weeks</div><div class="cad-save">Save 20%</div></button>
+          <button class="cad-btn active" data-cad="6"><div class="cad-weeks">6 weeks</div><div class="cad-save">Save 15%</div></button>
+          <button class="cad-btn" data-cad="8"><div class="cad-weeks">8 weeks</div><div class="cad-save">Save 10%</div></button>
+        </div>
+      </div>
+
+      <div class="dr-qty-row">
+        <span class="dr-label">Quantity</span>
+        <div class="dr-qty">
+          <button id="drQtyDown">−</button><span class="val" id="drQty">1</span><button id="drQtyUp">+</button>
+        </div>
+      </div>
+
+      <div class="dr-price-row">
+        <span class="price" id="drPrice"></span>
+        <span class="strike" id="drStrike"></span>
+        <span class="save" id="drSave"></span>
+      </div>
+    </div>
+    <footer class="drawer-foot">
+      <button class="btn btn-primary btn-block" id="drAdd">Add to bag · <span id="drTotal"></span></button>
+      <p class="dr-note">Free next-day delivery on orders of 2+ packs.</p>
+    </footer>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
